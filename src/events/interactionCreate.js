@@ -28,7 +28,6 @@ module.exports = {
     }
 
     if (interaction.isStringSelectMenu()) {
-      // Check if it's a play select menu
       if (interaction.customId.startsWith('play_select_')) {
         const playCommand = client.commands.get('play');
         if (playCommand?.handleSelect) {
